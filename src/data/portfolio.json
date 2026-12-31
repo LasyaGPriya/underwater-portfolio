@@ -1,0 +1,118 @@
+{
+  "name": "Lasya G Priya",
+  "role": "Python Full Stack Developer",
+  "intro": "I’m an aspiring developer who builds responsive, user-friendly web applications with Python and Django.",
+  "about": [
+    "I graduated from AMC Engineering College in Bengaluru with a degree in Computer Science and Engineering. I’m pursuing a career in Python full stack development.",
+    "During my internship at Besant Technologies, I built a Django store from the product catalogue to order processing. I’ve also worked on computer vision projects that turn hand gestures into speech and send alerts when a camera detects vandalism."
+  ],
+  "contact": {
+    "email": "lasyag2003@gmail.com",
+    "phone": "+91 9606459414",
+    "linkedin": "https://linkedin.com/in/lasya-g-priya",
+    "github": "https://github.com/LasyaGPriya",
+    "location": "Bengaluru, India"
+  },
+  "skills": [
+    ["Programming Languages", "Python", "JavaScript"],
+    ["Frontend Development", "HTML", "CSS", "JavaScript", "Bootstrap"],
+    ["Backend Development", "Django", "FastAPI", "Django ORM"],
+    ["Database Management", "SQL", "MySQL", "Firebase"],
+    ["Frameworks & Libraries", "OpenCV", "MediaPipe", "TensorFlow", "YOLO"],
+    [
+      "Development Tools",
+      "Git",
+      "GitHub",
+      "VS Code",
+      "Cursor",
+      "Jupyter Notebook"
+    ],
+    ["AI Tools", "Google Gemini AI", "ChatGPT", "Claude", "Prompt Engineering"],
+    ["Operating Systems", "Windows", "Linux"]
+  ],
+  "projects": [
+    {
+      "title": "E-Commerce Website Using Django",
+      "date": "April 2026",
+      "stack": [
+        "Python",
+        "Django",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "MySQL",
+        "Bootstrap"
+      ],
+      "summary": "A responsive online store with customer accounts, a shopping cart and an admin dashboard.",
+      "details": [
+        "I built the sign-in, product search and filtering features, and used sessions to manage the shopping experience.",
+        "I connected the cart and order workflow to MySQL through the Django ORM.",
+        "I designed responsive pages with Bootstrap and built an admin dashboard for products, categories, users and orders."
+      ]
+    },
+    {
+      "title": "Vandalism Detection Using Surveillance Camera",
+      "date": "September 2025",
+      "stack": ["Python", "YOLO", "OpenCV", "FastAPI", "Firebase"],
+      "summary": "A camera monitoring system that detects destructive activity and sends mobile alerts.",
+      "details": [
+        "I combined YOLO with action recognition models to identify suspicious or destructive activity in real time.",
+        "I connected a FastAPI backend to Firebase to manage event data and send automated notifications."
+      ],
+      "publication": "Vandalism Detection Using Surveillance Cameras Using YOLO and Action Recognition Models. International Research Journal of Advanced Engineering and Management (IRJAEM), Vol. 04, Issue 09, September 2025."
+    },
+    {
+      "title": "Sign Language Detection System",
+      "date": "December 2024",
+      "stack": ["Python", "OpenCV", "MediaPipe", "TensorFlow"],
+      "summary": "A webcam application that recognises hand gestures and converts them into text and speech.",
+      "details": [
+        "I tracked hands in live webcam frames with MediaPipe and processed the images with OpenCV.",
+        "I trained deep learning models to classify sign language gestures.",
+        "I converted recognised gestures into text and speech and optimised the pipeline for real-time use."
+      ]
+    }
+  ],
+  "experience": {
+    "title": "Python Full Stack Intern",
+    "company": "Besant Technologies",
+    "dates": "Feb 2026 – May 2026",
+    "details": [
+      "Built a Django e-commerce application with authentication, product management, a shopping cart and order processing.",
+      "Designed responsive interfaces with HTML, CSS, JavaScript and Bootstrap.",
+      "Used Django models, views, templates and the ORM to manage users, products and orders in MySQL.",
+      "Used Git, GitHub and VS Code for collaborative development. Wrote unit tests, fixed bugs and improved performance."
+    ]
+  },
+  "education": [
+    [
+      "Bachelor of Engineering",
+      "Computer Science and Engineering",
+      "AMC Engineering College, Bengaluru",
+      "Dec 2022 – Jun 2026",
+      "8.74 CGPA"
+    ],
+    [
+      "Pre-University",
+      "PCMB",
+      "Vidya Jyoti PU College, Kolar",
+      "Jun 2019 – Jul 2021",
+      "96%"
+    ],
+    [
+      "SSLC",
+      "Class X",
+      "New Horizon Higher School, Bagepalli",
+      "Jun 2018 – Apr 2019",
+      "93.12%"
+    ]
+  ],
+  "certifications": [
+    ["Python Full Stack Development Certification", "Besant Technologies"],
+    ["Google AI/ML Virtual Internship", ""],
+    ["Cloud Foundations", "AWS Academy"],
+    ["Python Essentials 1", "Cisco Networking Academy"],
+    ["Relational Database Management", "Infosys Springboard"],
+    ["Zero Trust Cloud Security Virtual Internship", ""]
+  ]
+}
